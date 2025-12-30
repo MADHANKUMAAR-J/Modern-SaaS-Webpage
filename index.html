@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nova — Modern SaaS Platform</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="styles.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            bg: "#020617",
+            primary: "#10b981",
+            secondary: "#38bdf8",
+            muted: "#94a3b8"
+          },
+          fontFamily: {
+            sans: ["Inter", "system-ui", "sans-serif"]
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="bg-bg text-slate-100 antialiased">
+
+  <header class="relative overflow-hidden">
+    <div class="absolute inset-0 hero-glow"></div>
+
+    <div class="max-w-7xl mx-auto px-6 py-32 grid lg:grid-cols-2 gap-20 items-center relative">
+      <div>
+        <h1 class="text-5xl lg:text-6xl font-semibold leading-tight tracking-tight">
+          A faster way to<br />
+          <span class="text-primary">build, ship,</span><br />
+          and scale products
+        </h1>
+
+        <p class="mt-6 text-lg text-muted max-w-xl">
+          Nova helps modern teams manage execution, automation,
+          and delivery with clarity and confidence.
+        </p>
+
+        <div class="mt-10 flex gap-4">
+          <a href="#" class="btn-primary">Start free trial</a>
+          <a href="#" class="btn-secondary">Request demo</a>
+        </div>
+      </div>
+
+      <div class="panel rounded-xl p-4">
+        <img
+          src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1400"
+          alt="Product dashboard"
+          class="rounded-lg object-cover w-full h-[320px]"
+        />
+      </div>
+    </div>
+  </header>
+
+  <section class="py-24 border-t border-white/10">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+      <p class="text-muted mb-10">
+        Trusted by product-driven organizations
+      </p>
+
+      <div class="flex flex-wrap justify-center gap-12 opacity-60">
+        <div class="brand-pill">Engineering</div>
+        <div class="brand-pill">FinTech</div>
+        <div class="brand-pill">SaaS</div>
+        <div class="brand-pill">Enterprise</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-28">
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-3 gap-10">
+      <div class="panel p-8 rounded-xl">
+        <img
+          src="https://images.unsplash.com/photo-1559028012-481c04fa702d?q=80&w=800"
+          class="rounded-md mb-6 h-40 w-full object-cover"
+        />
+        <h3 class="text-lg font-semibold mb-3">Operational Clarity</h3>
+        <p class="text-muted">
+          Visualize progress, risk, and execution in real time.
+        </p>
+      </div>
+
+      <div class="panel p-8 rounded-xl">
+        <img
+          src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?q=80&w=800"
+          class="rounded-md mb-6 h-40 w-full object-cover"
+        />
+        <h3 class="text-lg font-semibold mb-3">Predictable Automation</h3>
+        <p class="text-muted">
+          Replace manual work with reliable automated workflows.
+        </p>
+      </div>
+
+      <div class="panel p-8 rounded-xl">
+        <img
+          src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?q=80&w=800"
+          class="rounded-md mb-6 h-40 w-full object-cover"
+        />
+        <h3 class="text-lg font-semibold mb-3">Built for Scale</h3>
+        <p class="text-muted">
+          Secure architecture designed for growing teams.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-28 bg-white/5">
+    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-3 gap-14 text-center">
+      <div>
+        <div class="step">01</div>
+        <img
+          src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=600"
+          class="rounded-lg mb-4 h-40 w-full object-cover"
+        />
+        <h4 class="font-medium mb-2">Integrate</h4>
+        <p class="text-muted">Connect tools instantly.</p>
+      </div>
+
+      <div>
+        <div class="step">02</div>
+        <img
+          src="https://images.unsplash.com/photo-1553877522-43269d4ea984?q=80&w=600"
+          class="rounded-lg mb-4 h-40 w-full object-cover"
+        />
+        <h4 class="font-medium mb-2">Configure</h4>
+        <p class="text-muted">Customize workflows.</p>
+      </div>
+
+      <div>
+        <div class="step">03</div>
+        <img
+          src="https://images.unsplash.com/photo-1557804506-669a67965ba0?q=80&w=600"
+          class="rounded-lg mb-4 h-40 w-full object-cover"
+        />
+        <h4 class="font-medium mb-2">Execute</h4>
+        <p class="text-muted">Deliver outcomes faster.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-32 border-t border-white/10 text-center">
+    <h2 class="text-4xl font-semibold mb-4">Build with confidence</h2>
+    <p class="text-muted mb-8">Start free. Upgrade anytime.</p>
+    <a href="#" class="btn-primary px-10 py-4">Get started</a>
+  </section>
+
+  <footer class="py-10 text-center text-muted text-sm">
+  </footer>
+
+</body>
+</html>
